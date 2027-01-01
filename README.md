@@ -27,3 +27,9 @@
    - Joining the arrays
    - Splitting arrays
    - View vs Copy
+
+2. Pandas
+   - Series and DataFrame
+   - Reading a CSV file
+   - DataFrame properties - head(),tail(),..
+   - info() Vs describe()
